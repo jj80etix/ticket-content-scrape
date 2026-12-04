@@ -1003,7 +1003,15 @@
         "https://news.pollstar.com/?p=1231212",
         "https://news.pollstar.com/?p=1231152",
         "https://news.pollstar.com/?p=1231205",
-        "https://news.pollstar.com/?p=1231232"
+        "https://news.pollstar.com/?p=1231232",
+        "https://news.pollstar.com/?p=1231276",
+        "https://news.pollstar.com/?p=1231265",
+        "https://news.pollstar.com/?p=1231271",
+        "https://news.pollstar.com/?p=1231281",
+        "https://news.pollstar.com/?p=1231289",
+        "https://news.pollstar.com/?p=1231254",
+        "https://news.pollstar.com/?p=1231239",
+        "https://news.pollstar.com/?p=1231258"
       ]
     },
     "https://www.ftc.gov/feeds/press-release.xml": {
@@ -1592,7 +1600,12 @@
         "https://www.iqmagazine.com/?p=480810",
         "https://www.iqmagazine.com/?p=480787",
         "https://www.iqmagazine.com/?p=480770",
-        "https://www.iqmagazine.com/?p=480766"
+        "https://www.iqmagazine.com/?p=480766",
+        "https://www.iqmagazine.com/?p=480828",
+        "https://www.iqmagazine.com/?p=480727",
+        "https://www.iqmagazine.com/?p=480855",
+        "https://www.iqmagazine.com/?p=480840",
+        "https://www.iqmagazine.com/?p=480839"
       ]
     },
     "https://www.regulatoryoversight.com/feed/": {
@@ -1713,7 +1726,10 @@
         "https://www.regulatoryoversight.com/?p=24395",
         "https://www.regulatoryoversight.com/?p=24399",
         "https://www.regulatoryoversight.com/?p=24397",
-        "https://www.regulatoryoversight.com/?p=24406"
+        "https://www.regulatoryoversight.com/?p=24406",
+        "https://www.regulatoryoversight.com/?p=24411",
+        "https://www.regulatoryoversight.com/?p=24402",
+        "https://www.regulatoryoversight.com/?p=24413"
       ]
     },
     "https://www.theticketingbusiness.com/feed/": {
@@ -2901,7 +2917,17 @@
         "https://www.ticketnews.com/?p=127317",
         "https://www.ticketnews.com/?p=127348",
         "https://www.ticketnews.com/?p=127327",
-        "https://www.ticketnews.com/?p=127344"
+        "https://www.ticketnews.com/?p=127344",
+        "https://www.ticketnews.com/?p=127455",
+        "https://www.ticketnews.com/?p=127446",
+        "https://www.ticketnews.com/?p=127451",
+        "https://www.ticketnews.com/?p=127461",
+        "https://www.ticketnews.com/?p=127473",
+        "https://www.ticketnews.com/?p=127436",
+        "https://www.ticketnews.com/?p=127465",
+        "https://www.ticketnews.com/?p=127475",
+        "https://www.ticketnews.com/?p=127469",
+        "https://www.ticketnews.com/?p=127460"
       ]
     }
   }
