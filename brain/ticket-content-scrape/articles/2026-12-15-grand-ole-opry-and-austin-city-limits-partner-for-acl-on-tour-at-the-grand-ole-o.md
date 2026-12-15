@@ -1,0 +1,40 @@
+---
+title: "Grand Ole Opry And Austin City Limits Partner For ACL On Tour At The Grand Ole Opry On Feb. 25"
+author: "Wendy Pearl"
+source: "https://news.pollstar.com/feed/"
+url: "https://news.pollstar.com/2026/12/14/grand-ole-opry-and-austin-city-limits-partner-for-acl-on-tour-at-the-grand-ole-opry-on-feb-25/"
+type: article
+date: 2026-12-15
+tags: []
+---
+
+# Grand Ole Opry And Austin City Limits Partner For ACL On Tour At The Grand Ole Opry On Feb. 25
+
+## Summary
+
+The Grand Ole Opry and Austin City Limits announced a first-ever partnership, "ACL On Tour at the Grand Ole Opry," a one-off Nashville show on February 25 featuring Sheryl Crow, Lyle Lovett, Chris Isaak, Lukas Nelson and Vince Gill. Tickets go on sale December 15; the performance will be broadcast on radio (WSM) and PBS.
+
+### Key Points
+- First-ever crossover event between the two historic institutions, each marking recent milestone anniversaries (Opry's 100th in 2025, ACL's 50th in 2024).
+- Lineup includes several Opry and ACL Hall of Fame debuts; additional performers to be announced.
+- Content will air as a radio special and an hourlong PBS broadcast in late 2027.
+
+## Transcript
+
+![Current image: GOOACL1200x628 Opry AXS@2x](https://static.pollstar.com/wp-content/uploads/2026/12/GOOACL1200x628_Opry_AXS%402x-1024x536.png)
+
+Current image: GOOACL1200x628 Opry AXS@2x
+
+The Grand Ole Opry, the longest-running show in radio history, and Austin City Limits, the longest-running music program in television history, announce a first-ever partnership: “ACL On Tour at the Grand Ole Opry” taking place Feb. 25 at the Grand Ole Opry House in Nashville.
+
+Grammy-award winning singer-songwriter and Austin City Limits Hall of Famer Sheryl Crow and Grammy-winning Austin City Limits Hall of Fame legend Lyle Lovett will make their Opry debuts for the occasion alongside Americana Music Awards Lifetime Achievement Award winner Chris Isaak, who will also make his official Opry debut.
+
+Also scheduled to perform is acclaimed singer-songwriter Lukas Nelson and Opry member and Country Music Hall of Famer Vince Gill, who recently celebrated 35 years as an Opry member and has made multiple appearances on the Austin City Limits stage. Additional performers will be announced in the coming weeks. Tickets are on sale Dec. 15 at 10:00 AM/CT.  
+  
+The performance will also be recorded for an Opry radio special on 650 AM WSM, while musical highlights from the evening will be featured in an hourlong broadcast of Austin City Limits on PBS. Both specials are slated to air in late 2027.
+
+“Austin City Limits is thrilled to take the show on the road and bring the spirit of ACL and Austin to the legendary Grand Ole Opry stage,” stated Emily Bolf ACL Producer in the joint announcement. “ACL On Tour presents an exciting new chapter for the series, and we look forward to connecting with music fans across the country to celebrate the iconic venues and communities that keep live music thriving. There’s no better place to kick off this initiative than Nashville, and we are honored to partner with an historic institution that shares our passion for presenting extraordinary artists and unforgettable live music.”
+
+“I grew up coming to the Grand Ole Opry with my family on summer vacations and tuning in to the show from home. As I got a little older, I discovered ‘Austin City Limits’ on PBS and gave our VCR strenuous workouts watching and re-watching some of my favorite artists’ appearances so many times I can still recite their ACL setlists,” added Dan Rogers, Opry Executive Producer. “I’m certain I’m not alone in my excitement about the one-time union of these two shows that have together been incredible forces in music.”  
+  
+Bringing together more than 150 years of combined musical history, the partnership unites two landmark programs that have helped define America’s musical landscape. Nashville’s famed country music institution, the Grand Ole Opry, celebrated its 100th anniversary in 2025, while Austin’s venerable live music series, Austin City Limits, marked its 50th anniversary in 2024.
