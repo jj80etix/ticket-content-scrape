@@ -1102,7 +1102,9 @@
         "https://news.pollstar.com/?p=1232303",
         "https://news.pollstar.com/?p=1232534",
         "https://news.pollstar.com/?p=1232618",
-        "https://news.pollstar.com/?p=1231655"
+        "https://news.pollstar.com/?p=1231655",
+        "https://news.pollstar.com/?p=1232624",
+        "https://news.pollstar.com/?p=1231704"
       ]
     },
     "https://www.ftc.gov/feeds/press-release.xml": {
@@ -1905,7 +1907,9 @@
         "https://www.regulatoryoversight.com/?p=24480",
         "https://www.regulatoryoversight.com/?p=24485",
         "https://www.regulatoryoversight.com/?p=24493",
-        "https://www.regulatoryoversight.com/?p=24496"
+        "https://www.regulatoryoversight.com/?p=24496",
+        "https://www.regulatoryoversight.com/?p=24500",
+        "https://www.regulatoryoversight.com/?p=24506"
       ]
     },
     "https://www.theticketingbusiness.com/feed/": {
@@ -3190,7 +3194,17 @@
         "https://www.ticketnews.com/?p=128461",
         "https://www.ticketnews.com/?p=128480",
         "https://www.ticketnews.com/?p=128574",
-        "https://www.ticketnews.com/?p=128571"
+        "https://www.ticketnews.com/?p=128571",
+        "https://www.ticketnews.com/?p=128631",
+        "https://www.ticketnews.com/?p=128646",
+        "https://www.ticketnews.com/?p=128638",
+        "https://www.ticketnews.com/?p=128661",
+        "https://www.ticketnews.com/?p=128656",
+        "https://www.ticketnews.com/?p=128647",
+        "https://www.ticketnews.com/?p=128651",
+        "https://www.ticketnews.com/?p=128642",
+        "https://www.ticketnews.com/?p=128653",
+        "https://www.ticketnews.com/?p=128640"
       ]
     }
   }
