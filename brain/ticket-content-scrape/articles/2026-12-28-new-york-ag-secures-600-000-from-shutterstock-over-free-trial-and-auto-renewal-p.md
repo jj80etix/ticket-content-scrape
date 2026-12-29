@@ -1,0 +1,98 @@
+---
+title: "New York AG Secures $600,000 From Shutterstock Over Free Trial and Auto-Renewal Practices"
+author: "Troutman Pepper Locke State Attorneys General Team"
+source: "https://www.regulatoryoversight.com/feed/"
+url: "https://www.regulatoryoversight.com/2026/12/new-york-ag-secures-600000-from-shutterstock-over-free-trial-and-auto-renewal-practices/"
+type: article
+date: 2026-12-28
+tags: []
+---
+
+# New York AG Secures $600,000 From Shutterstock Over Free Trial and Auto-Renewal Practices
+
+## Summary
+
+New York Attorney General Letitia James secured a $600,000 settlement from Shutterstock resolving allegations of deceptive free-trial and auto-renewal practices, including billing users before promised free periods ended and failing to disclose how cancellation fees were calculated. The Dec. 23, 2026 settlement requires clearer enrollment disclosures, affirmative renewal consent, and easy cancellation, on top of restitution tied to Shutterstock's earlier $35M FTC settlement.
+
+### Key Points
+- $600,000 payment to New York due within 14 business days of the settlement's effective date.
+- Alleged conduct (2019–2024): unclear trial/subscription disclosures, early billing before the "free month" ended, no affirmative renewal consent, undisclosed cancellation-fee formulas.
+- New conduct terms apply nationwide: clear pre-consent disclosures, prompt confirmation emails, cancellation as easy as sign-up, no retention-based employee incentives.
+- Restitution tied to a prior $35M FTC settlement (May 2026); Shutterstock must email eligible NY consumers about FTC refunds.
+- Part of a pattern of 2026 NY AG subscription-practice settlements (Bloomberg News, 1-800-Flowers), signaling continued scrutiny into 2027.
+
+## Transcript
+
+[Skip to content](#lxb_af-loop)
+
+New York Attorney General (AG) Letitia James has [secured $600,000 from Shutterstock, Inc.](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-600000-shutterstock-deceiving-new-yorkers) to resolve allegations that the stock image platform misled New Yorkers about its free trials and subscriptions for image downloads. The [Assurance of Discontinuance](https://ag.ny.gov/sites/default/files/settlements-agreements/shutterstock-inc-assurance-of-discontinuance-2026.pdf) (AOD), announced December 23, 2026, resolves an investigation under Executive Law § 63(12), General Business Law (GBL) §§ 349 and 527-a, and the federal Restore Online Shoppers’ Confidence Act (ROSCA).
+
+### What Did the AG Allege Against Shutterstock?
+
+According to the Office of the Attorney General (OAG), between July 2019 and March 2024, Shutterstock’s free trial and subscription pricing pages for image downloads did not clearly disclose the offer terms, which often appeared in small print or in a linked terms and conditions document.
+
+The OAG also alleged that Shutterstock began charging free trial users for an annual subscription two to four days before their promised “free month” ended, and that its disclosures about billing timing shifted over time.
+
+Other allegations included:
+
+- **No affirmative consent.** Shutterstock did not obtain informed affirmative consent to automatic renewal from image subscribers. Paid subscription checkouts used an “auto renewal” checkbox, pre-checked before October 2023, but free trial customers never saw one.
+- **No proper acknowledgment.** Between April 2020 and at least March 2024, Shutterstock did not provide the post-purchase acknowledgment New York law requires.
+- **Undisclosed cancellation fees.** From February 2021 through May 2024, Shutterstock told customers a cancellation fee “may” apply without disclosing how it was calculated. The fee equaled the “savings” to date between the month-to-month rate and the annual rate, so a subscriber canceling a $29 per month plan (versus a $49 month-to-month rate) in the ninth month would owe $180.
+
+The OAG noted that consumers have filed numerous complaints with the OAG, Shutterstock, and other regulators since 2021. Shutterstock neither admits nor denies the OAG’s findings.
+
+### What Shutterstock Agreed to Do Under the Settlement
+
+Shutterstock will pay $600,000 to New York within 14 business days of the AOD’s effective date. It will also make restitution under its May 13, 2026, stipulation with the Federal Trade Commission (FTC), which makes at least $35 million available nationally, and email eligible New York consumers about how to obtain a refund from the FTC. The OAG must approve that email at least 10 days before it is sent.
+
+The AOD’s conduct terms apply to subscriptions offered to consumers anywhere in the U.S. on the Shutterstock platform:
+
+- **Enrollment:** Clearly and conspicuously disclose all material terms near the offer before the consumer consents, and obtain express, informed, and affirmative consent to automatic renewal before charging. “A pre-checked box or consent within a longer disclosure” does not count.
+- **Acknowledgment:** Promptly email a purchase confirmation, with a subject line identifying it as one, that states all material terms, the next charge date, the deadline to cancel, and how to cancel.
+- **Cancellation:** Offer cancellation that is “at least as easy to use as the process for initiating a Subscription,” without unreasonable barriers.
+- **Retention incentives:** Shutterstock may not compensate, evaluate, penalize, or promote employees or contractors based on cancellation or “save” rates.
+- **Compliance:** Bring all material-term disclosures into compliance within 90 days and deliver a sworn compliance report within 12 months.
+
+### What Should Subscription Businesses Do Now?
+
+Companies that offer free trials or automatically renewing plans to New York customers should consider these steps:
+
+- **Walk through every enrollment path.** Check paid search ads, product pages, mobile flows, sign-up forms, and checkout, and confirm that the material terms, including minimum commitments and termination fees, appear clearly next to the offer, not only in linked terms.
+- **Get separate, affirmative consent.** Use an unchecked box or similar step that applies to every plan, including free trials.
+- **Disclose how termination fees are calculated.** State the formula before purchase and use it consistently.
+- **Test cancellation.** Confirm online cancellation is as easy as sign-up and that each option clearly explains what it does.
+
+This is the latest in a string of AG subscription settlements, including with [Bloomberg News](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-500000-bloomberg-news-deceiving-consumers-about) and [1-800-Flowers](https://ag.ny.gov/sites/default/files/settlements-agreements/1-800-flowers.com-inc-assurance-of-discontinuance-2026.pdf) in 2026, so companies should expect more scrutiny of free trial and auto-renewal practices in 2027.
+
+---
+
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/501/userphoto/2935-1551989487.thumbnail.jpg) | **Ashley Taylor** – Co-leader and Firm Vice Chair   Ashley is co-leader of the firm’s nationally ranked State Attorneys General practice, vice chair of the firm, and a partner in its Regulatory Investigations, Strategy + Enforcement (RISE) Practice Group. He helps his clients navigate the complexities involved with multistate attorneys general investigations and enforcement actions, federal agency actions, and accompanying litigation. |
+| --- | --- |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/835/userphoto/11285-1670270394.jpg) | **Clay Friedman** – Co-leader   Clay co-leads the firm’s State Attorneys General practice and is nationally ranked by *Chambers USA* for AG Government Relations and in *Best Lawyers* for Advertising Law. He has dedicated his entire career to state attorney general and federal work, serving for nearly a decade in a senior role and more than 25+ years in private practice. Clay focuses his practice on helping industry-leading companies mitigate the risks associated with state and federal regulatory investigations and associated litigation. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/9878-1745954974.jpg) | **Chris Carlson   **Chris advises clients on regulatory, civil, and criminal investigations and litigation. With a background as an assistant attorney general, he provides practical guidance to clients with matters involving state attorneys general and federal regulatory agencies. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/13390-1764945213.jpg) | **Lauren Fincher   **Lauren has vast experience handling state attorneys general investigations, navigating complex regulatory compliance matters, and providing strategic counsel in enforcement actions across various industries. She helps clients manage high-stakes regulatory matters and guides them through complex legal landscapes. |
+| ![](https://lexblogplatform.com/wp-content/uploads/userphoto/5188-1783975383.jpg) | **Stephen Piepgrass   **Stephen leads the firm’s Regulatory Investigations, Strategy + Enforcement (RISE) Practice Group, representing clients in single and multistate enforcement actions, including inquiries and investigations involving state attorneys general and other state and federal governmental enforcement bodies including the CFPB and FTC. He regularly represents clients in highly regulated sectors such as financial services, emerging technologies, health care, insurance, and education. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/11286-1751994857.jpg) | **Michael Yaghi   **Mike handles high-profile investigations led by state attorneys general, the FTC, and other federal and state regulatory bodies. He assists clients through these complex government inquiries, assisting them throughout the entire life cycle of investigations, from regulatory enforcement through formal litigation. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/14251-1765897717.jpg) | **Matthew J. Berns   **Drawing on his experience in senior leadership roles in the New Jersey Attorney General’s and Governor’s Offices and as a trial attorney for the U.S. Department of Justice, Matt provides an insider’s perspective when guiding clients through complex government investigations, litigation, and other actions. |
+| ![](https://lexblogplatform.com/wp-content/uploads/userphoto/14892-1793806210.jpg) | **Erin Harrigan   **Erin has deep experience guiding clients through state, local, and federal government investigations and enforcement actions. As a first-chair litigator, she leads clients through these complex processes, with a particular focus on state and local government litigation. Erin heads teams defending against complex civil litigation involving state and federal regulations and white collar criminal matters. |
+| ![](https://lexblogplatform.com/wp-content/uploads/userphoto/14863-1794003768.jpg) | **Reade Jacob   **Reade counsels gaming companies, financial institutions, fintech and social media platforms, and other commercial clients on regulatory, enforcement, and compliance matters spanning three core areas: gaming and sports betting, consumer protection, and privacy and data security. His gaming practice covers daily fantasy sports investigations, state wagering licensure, social casino litigation, and federal and state gambling compliance. On the consumer protection side, he has represented clients before the CFPB, FTC, and state AGs, negotiating settlements and consent orders, and litigating high-stakes matters in administrative courts and arbitration proceedings. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/835/userphoto/13010-1722527677.thumbnail.jpg) | **Jeff Johnson   **Jeff helps clients navigate complex regulatory and litigation challenges with local, state, and federal authorities. His clients benefit from his decade of broad litigation experience, understanding of emerging state and federal regulatory issues, and strong relationships with attorneys general across the U.S. In addition to handling cases from trial through state or federal appeals, Jeff serves as amicus counsel in advancing legal rules to support his clients’ vital interests. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/13406-1736289692.thumbnail.jpg) | **Jay Myers   **Jay assists clients in heavily regulated industries, including health care, energy, insurance, emerging industries, and data privacy. He provides both regulatory legal advice and government relations strategies. Jay’s past and current clients include *Fortune* 10 companies, startups, nonprofits, industry associations, and advocacy groups. Recognizing that state government matters are often complex and multifaceted, he utilizes regulatory guidance, government advocacy, or both in tandem to deliver tailored solutions for each client’s unique needs. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/14058-1773780221.jpg) | **Zoe Schloss   **Zoe represents clients in litigation and government investigations. As former deputy attorney general for the Delaware Department of Justice, she is an experienced litigator who understands the enforcement priorities that impact her clients. Zoe works with individuals and corporate entities in highly regulated industries, including financial services, health care, and energy. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/835/userphoto/13275-1731004236.jpg) | **Jessica Birdsong   **Jessica is an associate in the firm’s Regulatory Investigations, Strategy + Enforcement Practice Group. She received her J.D. from the University of Richmond School of Law, *magna cum laude*, where she served as associate articles editor of the *Journal of Law & Technology*. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/13627-1742916078.jpg) | **Sydney Goldberg   **Sydney is an associate in the firm’s Regulatory Investigations, Strategy + Enforcement (RISE) Practice Group. She advises clients on regulatory compliance and state attorney general (AG) investigations in highly regulated industries, including health care and life sciences. She routinely helps clients navigate alcohol compliance and licensing issues, helping proactively manage regulatory risk. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/13523-1739396805.jpg) | **Troy Homesley   **Troy is an accomplished litigator who has represented and defended clients across a wide range of complex, high-stakes disputes at both the trial and appellate levels. He has represented technology companies, business executives, law firms, investment funds, high-ranking federal officials, international non-profits, and asylum seekers. Troy draws on his broad litigation experience to advise clients before litigation arises, while claims are pending or threatened, and leading up to and through trial and appeals. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/835/userphoto/10270-1633967139.thumbnail.jpg) | **Namrata Kang   **Namrata (Nam) is an associate in the firm’s Regulatory Investigations, Strategy + Enforcement (RISE) Practice Group, based in the Washington, D.C. office. She routinely advises clients on a wide variety of state and federal regulatory matters, with a particular emphasis on state consumer protection laws relating to consumer financial services and marketing and advertising. Nam’s experience transcends multiple industries, including financial services, telecommunications, media, and sports betting. |
+| ![](https://lexblogplatform.com/wp-content/uploads/userphoto/12144-1792521870.jpg) | **Michael Lafleur   **Michael is an associate in the firm’s Regulatory Investigations, Strategy, and Enforcement Practice Group. Based out of the firm’s Boston office, Mike has deep experience in litigation, investigations, and other regulatory matters involving state-level regulators and state attorneys general. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/14477-1773413108.jpg) | **William LaRosa   **Bill represents clients in complex regulatory investigations, state attorneys general matters, and enforcement proceedings. He draws on his experience as a former assistant U.S. attorney and as a private-sector litigator advising corporations in high-stakes litigation and regulatory investigations, including multistate AG investigations. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/880/userphoto/12891-1717433376.jpg) | **Lane Page   **Lane represents financial institutions and other clients in federal and state regulatory investigations and complex civil litigation. He is particularly focused on consumer protection and fair lending issues. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/501/userphoto/8010-1576160253.jpg) | **Dascher Pasco   **Dascher provides strategic counsel and representation to clients navigating regulatory compliance, enforcement, and high-stakes litigation. She regularly represents clients in both single and multistate state attorney general (AG) investigations and enforcement actions, as well as before other state enforcement bodies and local government agencies. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/13460-1737582009.thumbnail.jpg) | **Kyara Rivera Rivera   **Kyara is an associate in the firm’s Regulatory Investigations, Strategy + Enforcement Practice Group. She received her J.D. from the University of Richmond School of Law, cum laude, where she served as publications and online editor of the *Public Interest Law Review.* |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/925/userphoto/13917-1753455951.jpg) | **Timothy Shyu   **Timothy advises clients on regulatory compliance and enforcement in highly regulated industries, including health care and life sciences, data privacy and cybersecurity, and emerging technology. He assists companies in navigating complex investigations and enforcement actions, helping them mitigate regulatory risk proactively. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/835/userphoto/11567-1673471849.jpg) | **Trey Smith   **Trey focuses his practice on representing and advising regulated utilities before state public utility commissions. He routinely helps clients obtain certificates of public convenience and necessity for transmission infrastructure. In this role, Trey works with his clients’ subject-matter experts to manage administrative proceedings, including by preparing initial filings; responding to discovery requests; drafting rebuttal testimony; and litigating any disputed issues. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/501/userphoto/7657-1566232499.jpg) | **Daniel Waltz   **Dan helps clients navigate all aspects highly regulated relationships between industry participants and federal, state and local governments. Whether engaging with regulators, negotiating transactions or representing clients in the courtroom, he delivers solutions that help his clients achieve their strategic goals. |
+| ![](https://lexblogplatform.com/wp-content/uploads/sites/835/userphoto/11333-1672957398.jpg) | **Stephanie Kozol   **Stephanie is Troutman Pepper Locke’s senior government relations manager in the state attorneys general department. |
+
+In addition to cookies that are necessary for website operation, this website uses cookies and other tracking tools for various purposes, including to provide enhanced functionality and measure website performance. To learn more about our information practices, please visit our [Global Privacy Notice](/global-privacy-notice).
+
+[Agree](#) [Decline](#)
